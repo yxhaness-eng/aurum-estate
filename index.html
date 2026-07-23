@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aurum Estate — Премиальная недвижимость в Москве</title>
+  <meta name="description" content="Частный портфель пентхаусов и резиденций в историческом центре Москвы. Объекты, которых нет в открытой продаже.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23141416'/%3E%3Ctext x='32' y='45' font-family='Georgia' font-size='38' fill='%23b9924f' text-anchor='middle'%3EА%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Прелоадер -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-box">
+      <div class="preloader-mark">А</div>
+      <div class="preloader-line"><span></span></div>
+      <div class="preloader-text">Aurum Estate</div>
+    </div>
+  </div>
+
+  <!-- Прогресс скролла -->
+  <div class="progress" id="progress"></div>
+
+  <!-- Шапка -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#hero" class="logo">
+        <span class="logo-mark">А</span>
+        <span class="logo-text">AURUM<small>estate</small></span>
+      </a>
+      <nav class="nav">
+        <a href="#catalog">Резиденции</a>
+        <a href="#about">О компании</a>
+        <a href="#team">Команда</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <div class="header-right">
+        <a class="header-phone" href="tel:+74951207070">+7 495 120-70-70</a>
+        <a href="#contact" class="btn btn-gold btn-sm">Подобрать объект</a>
+        <button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Мобильное меню -->
+  <div class="m-menu" id="mMenu">
+    <nav class="m-nav">
+      <a href="#catalog">Резиденции</a>
+      <a href="#about">О компании</a>
+      <a href="#team">Команда</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+    <a class="m-phone" href="tel:+74951207070">+7 495 120-70-70</a>
+  </div>
+
+  <main>
+    <!-- ГЕРОЙ -->
+    <section class="hero" id="hero">
+      <div class="hero-media" id="heroMedia">
+        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=80" alt="Интерьер пентхауса в Москве">
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-side">Москва · 55.7558° N — 37.6173° E</div>
+
+      <div class="container hero-wrap">
+        <div class="hero-inner">
+          <div class="hero-badge anim" style="--d:.15s"><span class="dot"></span>Закрытый клуб резиденций · Москва</div>
+          <h1 class="hero-title">
+            <span class="anim" style="--d:.3s">Адрес, который</span>
+            <span class="anim" style="--d:.45s"><em>говорит</em> сам за себя</span>
+          </h1>
+          <p class="hero-sub anim" style="--d:.6s">Частный портфель пентхаусов и резиденций в историческом центре Москвы. Объекты, которых нет в открытой продаже.</p>
+          <div class="hero-actions anim" style="--d:.75s">
+            <a href="#catalog" class="btn btn-gold">Смотреть резиденции</a>
+            <a href="#contact" class="btn btn-ghost">Закрытый показ</a>
+          </div>
+          <div class="hero-facts anim" style="--d:.9s">
+            <div><b>14</b><span>лет на рынке</span></div>
+            <div><b>1 250+</b><span>закрытых сделок</span></div>
+            <div><b>№ 1</b><span>в сегменте de luxe</span></div>
+          </div>
+        </div>
+
+        <!-- Поиск недвижимости -->
+        <form class="search anim" style="--d:1.05s" id="searchForm">
+          <div class="search-tabs">
+            <button type="button" class="tab active">Купить</button>
+            <button type="button" class="tab">Аренда</button>
+            <div class="search-note"><span class="dot"></span>24 объекта в закрытом портфеле</div>
+          </div>
+          <div class="search-body">
+            <div class="field">
+              <label>Район</label>
+              <select>
+                <option>Любой район</option>
+                <option>Патриаршие пруды</option>
+                <option>Остоженка</option>
+                <option>Хамовники</option>
+                <option>Арбат</option>
+                <option>Якиманка</option>
+                <option>Москва-Сити</option>
+              </select>
+            </div>
+            <div class="field">
+              <label>Тип жилья</label>
+              <select>
+                <option>Любой тип</option>
+                <option>Пентхаус</option>
+                <option>Апартаменты</option>
+                <option>Клубный дом</option>
+                <option>Особняк</option>
+              </select>
+            </div>
+            <div class="field">
+              <label>Комнаты</label>
+              <select>
+                <option>Любые</option>
+                <option>2 комнаты</option>
+                <option>3 комнаты</option>
+                <option>4 комнаты</option>
+                <option>5 и более</option>
+              </select>
+            </div>
+            <div class="field">
+              <label>Бюджет</label>
+              <select>
+                <option>Любой бюджет</option>
+                <option>До 100 млн ₽</option>
+                <option>100 — 200 млн ₽</option>
+                <option>200 — 400 млн ₽</option>
+                <option>Свыше 400 млн ₽</option>
+              </select>
+            </div>
+            <button class="btn btn-gold search-btn" type="submit">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg>
+              Найти
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <div class="hero-scroll anim" style="--d:1.2s"><span class="line"></span>Листайте вниз</div>
+    </section>
+
+    <!-- Бегущая строка районов -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Патриаршие пруды</span><i>✦</i><span>Остоженка</span><i>✦</i><span>Хамовники</span><i>✦</i><span>Арбат</span><i>✦</i><span>Якиманка</span><i>✦</i><span>Москва-Сити</span><i>✦</i><span>Плющиха</span><i>✦</i><span>Тверской</span><i>✦</i>
+        <span>Патриаршие пруды</span><i>✦</i><span>Остоженка</span><i>✦</i><span>Хамовники</span><i>✦</i><span>Арбат</span><i>✦</i><span>Якиманка</span><i>✦</i><span>Москва-Сити</span><i>✦</i><span>Плющиха</span><i>✦</i><span>Тверской</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ИЗБРАННЫЕ КВАРТИРЫ -->
+    <section class="section" id="catalog">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <div class="eyebrow">Избранный портфель</div>
+            <h2 class="sec-title">Резиденции, которых <em>нет в открытой продаже</em></h2>
+          </div>
+          <div class="section-side">
+            <p>Каждый объект проходит закрытую юридическую экспертизу и презентуется лично — до публикации на рынке.</p>
+            <a href="#contact" class="link-arrow">Запросить полный каталог
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="cards">
+          <!-- Карточка 1 — вертикальная -->
+          <article class="card card--tall" data-reveal>
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=80" alt="Пентхаус «Патриаршие»" loading="lazy">
+              <span class="badge">Эксклюзив</span>
+              <button class="fav" type="button" aria-label="В избранное"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></button>
+              <a href="#contact" class="card-go" aria-label="Подробнее"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            </div>
+            <div class="card-body">
+              <div class="card-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Патриаршие пруды</div>
+              <h3 class="card-title">Пентхаус «Патриаршие»</h3>
+              <div class="card-specs">
+                <div class="spec"><b>240 м²</b><span>Площадь</span></div>
+                <div class="spec"><b>5</b><span>Комнат</span></div>
+                <div class="spec"><b>7/7</b><span>Этаж</span></div>
+              </div>
+              <div class="card-foot"><div class="price">480 млн ₽</div><div class="card-id">ID 4821</div></div>
+            </div>
+          </article>
+
+          <!-- Карточка 2 -->
+          <article class="card" data-reveal data-delay="100">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80" alt="Резиденция «Остоженка»" loading="lazy">
+              <span class="badge">Вид на Кремль</span>
+              <button class="fav" type="button" aria-label="В избранное"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></button>
+              <a href="#contact" class="card-go" aria-label="Подробнее"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            </div>
+            <div class="card-body">
+              <div class="card-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Остоженка</div>
+              <h3 class="card-title">Резиденция «Остоженка»</h3>
+              <div class="card-specs">
+                <div class="spec"><b>168 м²</b><span>Площадь</span></div>
+                <div class="spec"><b>4</b><span>Комнат</span></div>
+                <div class="spec"><b>5/9</b><span>Этаж</span></div>
+              </div>
+              <div class="card-foot"><div class="price">295 млн ₽</div><div class="card-id">ID 4795</div></div>
+            </div>
+          </article>
+
+          <!-- Карточка 3 -->
+          <article class="card" data-reveal data-delay="200">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=80" alt="Апартаменты «Федерация»" loading="lazy">
+              <span class="badge">Панорама 360°</span>
+              <button class="fav" type="button" aria-label="В избранное"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></button>
+              <a href="#contact" class="card-go" aria-label="Подробнее"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            </div>
+            <div class="card-body">
+              <div class="card-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Москва-Сити</div>
+              <h3 class="card-title">Апартаменты «Федерация»</h3>
+              <div class="card-specs">
+                <div class="spec"><b>120 м²</b><span>Площадь</span></div>
+                <div class="spec"><b>3</b><span>Комнат</span></div>
+                <div class="spec"><b>52/65</b><span>Этаж</span></div>
+              </div>
+              <div class="card-foot"><div class="price">145 млн ₽</div><div class="card-id">ID 4802</div></div>
+            </div>
+          </article>
+
+          <!-- Карточка 4 -->
+          <article class="card" data-reveal data-delay="100">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80" alt="Клубный дом «Арбатъ»" loading="lazy">
+              <span class="badge">Новый объект</span>
+              <button class="fav" type="button" aria-label="В избранное"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></button>
+              <a href="#contact" class="card-go" aria-label="Подробнее"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            </div>
+            <div class="card-body">
+              <div class="card-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Арбат</div>
+              <h3 class="card-title">Клубный дом «Арбатъ»</h3>
+              <div class="card-specs">
+                <div class="spec"><b>210 м²</b><span>Площадь</span></div>
+                <div class="spec"><b>5</b><span>Комнат</span></div>
+                <div class="spec"><b>4/6</b><span>Этаж</span></div>
+              </div>
+              <div class="card-foot"><div class="price">360 млн ₽</div><div class="card-id">ID 4830</div></div>
+            </div>
+          </article>
+
+          <!-- Карточка 5 -->
+          <article class="card" data-reveal data-delay="200">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1200&q=80" alt="Лофт «Хамовники»" loading="lazy">
+              <button class="fav" type="button" aria-label="В избранное"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></button>
+              <a href="#contact" class="card-go" aria-label="Подробнее"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            </div>
+            <div class="card-body">
+              <div class="card-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Хамовники</div>
+              <h3 class="card-title">Лофт «Хамовники»</h3>
+              <div class="card-specs">
+                <div class="spec"><b>145 м²</b><span>Площадь</span></div>
+                <div class="spec"><b>3</b><span>Комнат</span></div>
+                <div class="spec"><b>3/8</b><span>Этаж</span></div>
+              </div>
+              <div class="card-foot"><div class="price">189 млн ₽</div><div class="card-id">ID 4788</div></div>
+            </div>
+          </article>
+
+          <!-- Карточка 6 — широкая -->
+          <article class="card card--wide" data-reveal>
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1400&q=80" alt="Гранд-апартаменты «Якиманка»" loading="lazy">
+              <span class="badge">Эксклюзив</span>
+              <button class="fav" type="button" aria-label="В избранное"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></button>
+              <a href="#contact" class="card-go" aria-label="Подробнее"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            </div>
+            <div class="card-body">
+              <div class="card-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Якиманка</div>
+              <h3 class="card-title">Гранд-апартаменты «Якиманка»</h3>
+              <p class="card-extra">Терраса 40 м² · два машино-места · авторская отделка de luxe · камин и винный погреб.</p>
+              <div class="card-specs">
+                <div class="spec"><b>186 м²</b><span>Площадь</span></div>
+                <div class="spec"><b>4</b><span>Комнат</span></div>
+                <div class="spec"><b>6/7</b><span>Этаж</span></div>
+              </div>
+              <div class="card-foot"><div class="price">310 млн ₽</div><div class="card-id">ID 4812</div></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- СТАТИСТИКА -->
+    <section class="section stats" id="about">
+      <div class="container stats-grid">
+        <div class="stats-left" data-reveal>
+          <div class="eyebrow">О компании</div>
+          <h2 class="sec-title">Цифры, за которыми <em>стоит доверие</em></h2>
+          <p>Aurum Estate — частное бюро недвижимости. Мы не гонимся за объёмом: четырнадцать лет мы отбираем лучшие объекты центра Москвы и сопровождаем сделки, о которых не принято говорить публично.</p>
+          <div class="sign">
+            <div class="sign-name">Александр Верский</div>
+            <div class="sign-role">Основатель и управляющий партнёр</div>
+          </div>
+        </div>
+        <div class="stat-grid">
+          <div class="stat" data-reveal><div class="stat-num"><span data-count="14">0</span></div><div class="stat-label">Лет безупречной репутации</div></div>
+          <div class="stat" data-reveal data-delay="100"><div class="stat-num"><span data-count="1250">0</span>+</div><div class="stat-label">Закрытых сделок</div></div>
+          <div class="stat" data-reveal data-delay="150"><div class="stat-num"><span data-count="98">0</span>%</div><div class="stat-label">Клиентов приходят по рекомендации</div></div>
+          <div class="stat" data-reveal data-delay="250"><div class="stat-num"><span data-count="42">0</span> млрд</div><div class="stat-label">Совокупный объём сделок, ₽</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- КОМАНДА -->
+    <section class="section team" id="team">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <div class="eyebrow">Команда</div>
+            <h2 class="sec-title">Брокеры, которым <em>доверяют состояния</em></h2>
+          </div>
+          <div class="section-side">
+            <p>Каждого клиента ведёт персональный партнёр бюро — от первого звонка до передачи ключей.</p>
+          </div>
+        </div>
+        <div class="team-grid">
+          <article class="agent" data-reveal>
+            <div class="agent-media">
+              <span class="agent-index">01</span>
+              <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=80" alt="Александр Верский" loading="lazy">
+              <div class="agent-contacts">
+                <a class="contact-ic" href="tel:+74951207070" aria-label="Позвонить"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.4 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.6 2z"/></svg></a>
+                <a class="contact-ic" href="#" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a>
+                <a class="contact-ic" href="mailto:a.versky@aurum.estate" aria-label="Почта"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+              </div>
+            </div>
+            <div class="agent-info">
+              <h3 class="agent-name">Александр Верский</h3>
+              <div class="agent-role">Основатель · Управляющий партнёр</div>
+              <div class="agent-meta">В компании с 2012 года · 214 сделок</div>
+            </div>
+          </article>
+          <article class="agent" data-reveal data-delay="100">
+            <div class="agent-media">
+              <span class="agent-index">02</span>
+              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80" alt="Екатерина Ланская" loading="lazy">
+              <div class="agent-contacts">
+                <a class="contact-ic" href="tel:+74951207070" aria-label="Позвонить"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.4 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.6 2z"/></svg></a>
+                <a class="contact-ic" href="#" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a>
+                <a class="contact-ic" href="mailto:e.lanskaya@aurum.estate" aria-label="Почта"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+              </div>
+            </div>
+            <div class="agent-info">
+              <h3 class="agent-name">Екатерина Ланская</h3>
+              <div class="agent-role">Партнёр · Отдел «Остоженка»</div>
+              <div class="agent-meta">11 лет в недвижимости · 168 сделок</div>
+            </div>
+          </article>
+          <article class="agent" data-reveal data-delay="200">
+            <div class="agent-media">
+              <span class="agent-index">03</span>
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=800&q=80" alt="Михаил Гронский" loading="lazy">
+              <div class="agent-contacts">
+                <a class="contact-ic" href="tel:+74951207070" aria-label="Позвонить"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.4 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.6 2z"/></svg></a>
+                <a class="contact-ic" href="#" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a>
+                <a class="contact-ic" href="mailto:m.gronsky@aurum.estate" aria-label="Почта"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+              </div>
+            </div>
+            <div class="agent-info">
+              <h3 class="agent-name">Михаил Гронский</h3>
+              <div class="agent-role">Ведущий брокер · Москва-Сити</div>
+              <div class="agent-meta">9 лет в недвижимости · 143 сделки</div>
+            </div>
+          </article>
+          <article class="agent" data-reveal data-delay="300">
+            <div class="agent-media">
+              <span class="agent-index">04</span>
+              <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=800&q=80" alt="Дарья Вольская" loading="lazy">
+              <div class="agent-contacts">
+                <a class="contact-ic" href="tel:+74951207070" aria-label="Позвонить"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.4 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.6 2z"/></svg></a>
+                <a class="contact-ic" href="#" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a>
+                <a class="contact-ic" href="mailto:d.volskaya@aurum.estate" aria-label="Почта"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+              </div>
+            </div>
+            <div class="agent-info">
+              <h3 class="agent-name">Дарья Вольская</h3>
+              <div class="agent-role">Отдел частных клиентов</div>
+              <div class="agent-meta">8 лет в недвижимости · 121 сделка</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ОТЗЫВЫ -->
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <div class="eyebrow">Отзывы</div>
+            <h2 class="sec-title">Слово <em>наших клиентов</em></h2>
+          </div>
+          <div class="section-side">
+            <p>Мы храним конфиденциальность, но некоторые клиенты разрешают поделиться впечатлениями.</p>
+          </div>
+        </div>
+
+        <div class="reviews-grid" id="revArea" data-reveal>
+          <div class="rev-main">
+            <div class="rev-slider" id="revSlider">
+              <blockquote class="rev-slide active"
+                data-name="Игорь Савельев" data-role="Владелец «Савельев Групп»"
+                data-deal="Сделка: пентхаус на Остоженке"
+                data-avatar="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=80">
+                <div class="rev-quote">«Команда Aurum нашла пентхаус, которого не было ни в одном каталоге, и закрыла сделку за три недели. Тихий, точный, безупречный сервис — именно так это должно работать.»</div>
+              </blockquote>
+              <blockquote class="rev-slide"
+                data-name="Елена Крамер" data-role="Учредитель Kramer Family Office"
+                data-deal="Сделка: резиденция на Патриарших"
+                data-avatar="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=300&q=80">
+                <div class="rev-quote">«Мы покупали квартиру дистанционно, из Дубая. Юристы Aurum провели всё так, что я прилетела только на подписание. Доверие — их главный актив.»</div>
+              </blockquote>
+              <blockquote class="rev-slide"
+                data-name="Андрей Мельников" data-role="Партнёр инвестиционного фонда"
+                data-deal="Сделка: апартаменты в Сити"
+                data-avatar="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80">
+                <div class="rev-quote">«Третий объект приобретаю с Aurum. Они не продают метры — они понимают, как ты хочешь жить, и находят это. Рекомендую только самым близким.»</div>
+              </blockquote>
+            </div>
+            <div class="rev-controls">
+              <button class="rev-btn" id="revPrev" aria-label="Предыдущий отзыв"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></button>
+              <button class="rev-btn" id="revNext" aria-label="Следующий отзыв"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+              <div class="rev-count"><span id="revCur">01</span><span class="rev-total"> / 03</span></div>
+            </div>
+            <div class="rev-progress"><span id="revBar"></span></div>
+          </div>
+
+          <aside class="rev-author" id="revAuthor">
+            <img class="rev-avatar" id="revAvatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=80" alt="Клиент">
+            <div class="rev-name" id="revName">Игорь Савельев</div>
+            <div class="rev-role" id="revRole">Владелец «Савельев Групп»</div>
+            <div class="rev-stars">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3 6.6 7 .8-5.2 4.8 1.4 7-6.2-3.6L5.8 21l1.4-7L2 9.4l7-.8z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3 6.6 7 .8-5.2 4.8 1.4 7-6.2-3.6L5.8 21l1.4-7L2 9.4l7-.8z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3 6.6 7 .8-5.2 4.8 1.4 7-6.2-3.6L5.8 21l1.4-7L2 9.4l7-.8z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3 6.6 7 .8-5.2 4.8 1.4 7-6.2-3.6L5.8 21l1.4-7L2 9.4l7-.8z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3 6.6 7 .8-5.2 4.8 1.4 7-6.2-3.6L5.8 21l1.4-7L2 9.4l7-.8z"/></svg>
+            </div>
+            <div class="rev-deal" id="revDeal">Сделка: пентхаус на Остоженке</div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- КОНТАКТЫ -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact-wrap" data-reveal>
+          <div class="contact-info">
+            <div class="eyebrow">Контакты</div>
+            <h2 class="sec-title">Начнём <em>с разговора</em></h2>
+            <p class="contact-lead">Закрытые презентации проводятся по предварительной записи — в офисе на Романовом переулке или на объекте.</p>
+
+            <div class="c-row">
+              <div class="c-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+              <div><span class="c-label">Адрес</span><div class="c-value">Москва, Романов переулок, 2, стр. 1</div></div>
+            </div>
+            <div class="c-row">
+              <div class="c-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.4 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.6 2z"/></svg></div>
+              <div><span class="c-label">Телефон</span><a class="c-value" href="tel:+74951207070">+7 495 120-70-70</a></div>
+            </div>
+            <div class="c-row">
+              <div class="c-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div>
+              <div><span class="c-label">Почта</span><a class="c-value" href="mailto:hello@aurum.estate">hello@aurum.estate</a></div>
+            </div>
+            <div class="c-row">
+              <div class="c-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+              <div><span class="c-label">Часы работы</span><div class="c-value">Ежедневно 9:00 — 21:00, по записи</div></div>
+            </div>
+
+            <div class="contact-socials">
+              <a class="contact-ic" href="#" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a>
+              <a class="contact-ic" href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5c-1.5 0-3-.4-4.2-1.1L3 20l1.1-5.3A8.5 8.5 0 1 1 21 11.5z"/></svg></a>
+              <a class="contact-ic" href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a>
+            </div>
+            <div class="contact-sign">Aurum Estate</div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-body" id="formBody">
+              <h3 class="form-title">Оставьте заявку</h3>
+              <p class="form-sub">Персональный брокер свяжется с вами в течение 15 минут.</p>
+              <div class="form-row">
+                <div class="field-f"><input id="fName" type="text" placeholder=" " required><label for="fName">Ваше имя *</label></div>
+                <div class="field-f"><input id="fPhone" type="tel" placeholder=" " required><label for="fPhone">Телефон *</label></div>
+              </div>
+              <div class="field-f"><input id="fEmail" type="email" placeholder=" "><label for="fEmail">Email</label></div>
+              <div class="field-f select-f">
+                <select id="fType" required>
+                  <option value="" disabled selected></option>
+                  <option>Пентхаус</option>
+                  <option>Апартаменты</option>
+                  <option>Клубный дом</option>
+                  <option>Инвестиционный объект</option>
+                </select>
+                <label for="fType">Что вас интересует</label>
+              </div>
+              <div class="field-f"><textarea id="fMsg" rows="3" placeholder=" "></textarea><label for="fMsg">Комментарий</label></div>
+              <label class="check">
+                <input type="checkbox" required>
+                <span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span>
+                <span class="check-text">Согласен с политикой конфиденциальности и обработкой персональных данных</span>
+              </label>
+              <button type="submit" class="btn btn-gold btn-block" id="submitBtn">
+                Отправить заявку
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+            <div class="form-done" id="formDone">
+              <div class="done-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg></div>
+              <h3>Заявка принята</h3>
+              <p>Благодарим за доверие. Персональный брокер свяжется с вами в ближайшее время.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ПОДВАЛ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="f-brand">
+          <a href="#hero" class="logo">
+            <span class="logo-mark">А</span>
+            <span class="logo-text">AURUM<small>estate</small></span>
+          </a>
+          <p>Частное бюро премиальной недвижимости. Москва, с 2012 года.</p>
+          <div class="contact-socials">
+            <a class="contact-ic" href="#" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a>
+            <a class="contact-ic" href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5c-1.5 0-3-.4-4.2-1.1L3 20l1.1-5.3A8.5 8.5 0 1 1 21 11.5z"/></svg></a>
+            <a class="contact-ic" href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a>
+          </div>
+        </div>
+        <div class="f-col">
+          <h4>Навигация</h4>
+          <a href="#catalog">Резиденции</a>
+          <a href="#about">О компании</a>
+          <a href="#team">Команда</a>
+          <a href="#reviews">Отзывы</a>
+          <a href="#contact">Контакты</a>
+        </div>
+        <div class="f-col">
+          <h4>Контакты</h4>
+          <a href="#contact">Москва, Романов пер., 2, стр. 1</a>
+          <a href="tel:+74951207070">+7 495 120-70-70</a>
+          <a href="mailto:hello@aurum.estate">hello@aurum.estate</a>
+          <a href="#contact">Ежедневно 9:00 — 21:00</a>
+        </div>
+        <div class="f-col f-sub">
+          <h4>Закрытые предложения</h4>
+          <p>Раз в месяц — письмо с объектами до их публикации на рынке.</p>
+          <form class="f-sub-form" id="subForm">
+            <input type="email" placeholder="Ваш email" required>
+            <button class="btn btn-gold btn-sm" type="submit" aria-label="Подписаться"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-word" aria-hidden="true">АУРУМ</div>
+      <div class="footer-bar">
+        <span>© 2012–2026 Aurum Estate. Премиальная недвижимость Москвы</span>
+        <div class="f-links">
+          <a href="#">Политика конфиденциальности</a>
+          <a href="#">Не является публичной офертой</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Уведомление -->
+  <div class="toast" id="toast">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>
+    <span id="toastText"></span>
+  </div>
+
+  <!-- Наверх -->
+  <button class="to-top" id="toTop" aria-label="Наверх"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
